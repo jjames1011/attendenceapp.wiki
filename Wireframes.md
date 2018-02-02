@@ -5,5 +5,5 @@ Dana's Wireframes:
 
 Sue's Wireframes:
 <img src="images/home_page.JPG" width="300px" height="400px" />
-<img src="images/attendence_history_page.JPG" width="300px" height="400px" />
+<img src="images/attendance_history_page.JPG" width="300px" height="400px" />
 <img src="images/student_info_page.JPG" width="300px" height="400px" />
