@@ -12,3 +12,8 @@ Jonathan's Wireframes:
 
 <img src='images/IMG_0886.JPG' width='300px' height='400px' rotate='90'/>
 <img src='images/IMG_0890.JPG' width='300px' height='400px' rotate='90'/>
+
+Thai's Wireframes:
+
+<img src='images/wf1.jpg' width='300px' height='400px'/>
+<img src='images/wf2.jpg' width='300px' height='400px'/>
