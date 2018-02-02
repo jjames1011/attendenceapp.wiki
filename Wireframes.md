@@ -1,3 +1,3 @@
 Wireframes:
 
-[[images/Wireframe1.jpeg]]
+[[images/Wireframe1.jpg]]
