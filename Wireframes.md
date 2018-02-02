@@ -4,6 +4,6 @@ Dana's Wireframes:
 <img src="images/Wireframe2.jpg" width="300px" height="400px" />
 
 Sue's Wireframes:
-<img src="images/home_page.jpg" width="300px" height="400px" />
-<img src="images/attendence_history_page.jpg" width="300px" height="400px" />
-<img src="images/student_info_page.jpg" width="300px" height="400px" />
+<img src="images/home_page.JPG" width="300px" height="400px" />
+<img src="images/attendence_history_page.JPG" width="300px" height="400px" />
+<img src="images/student_info_page.JPG" width="300px" height="400px" />
