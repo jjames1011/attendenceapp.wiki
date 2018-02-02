@@ -10,5 +10,5 @@ Sue's Wireframes:
 
 Jonathan's Wireframes:
 
-<img src='images/IMG_0886.JPG' width='300' height='400' rotate='90'/>
-<img src='images/IMG_0890.JPG' width='300' height='400' rotate='90'/>
+<img src='images/IMG_0886.JPG' width='400' height='300' rotate='90'/>
+<img src='images/IMG_0890.JPG' width='400' height='300' rotate='90'/>
