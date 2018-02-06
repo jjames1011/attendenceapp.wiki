@@ -1,4 +1,4 @@
-Wireframes for Student Information Page, Home Page and Class View Page
+Wireframes for Home Page, Class View Page and Student Info Page
 
 <p><img src="images/home_page_v2.jpg" width="400px" height="300px" /></p>
 <p><img src="images/class_view_page_v2.jpg" width="400px" height="300px" /></p>
